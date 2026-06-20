@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form</title>
+</head>
+<body>
+
+<form>
+    <fieldset>
+        <legend><b>Login</b></legend>
+
+        <label><b>Username*</b></label><br>
+        <input type="text" name="username"><br><br>
+
+        <label><b>Password*</b></label><br>
+        <input type="password" name="password">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><b>Gender*</b></legend>
+
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Programming Skill</legend>
+
+        <input type="checkbox" name="skill" value="Java"> Java
+        <input type="checkbox" name="skill" value="C++" checked> C++
+        <input type="checkbox" name="skill" value="C#"> C#
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Fruit</legend>
+
+        <label>Choose a fruit:</label>
+        <select>
+            <option>Apple</option>
+            <option>Banana</option>
+            <option selected>Mango</option>
+            <option>Orange</option>
+        </select>
+    </fieldset>
+
+    <br>
+
+    <textarea rows="6" cols="50" placeholder="Enter your comment here"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="SEND">
+    <input type="reset" value="RESET">
+
+</form>
+
+</body>
+</html>
